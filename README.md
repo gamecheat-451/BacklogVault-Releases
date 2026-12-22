@@ -6,7 +6,7 @@
 
 ## Скачать
 
-**Версия v1.3.0-beta.3** · [Что изменилось](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.3.0-beta.3) · [Все версии](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+**Версия v1.3.0-beta.5** · [Что изменилось](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.3.0-beta.3) · [Все версии](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 | Платформа | Скачать | Установка |
 | --- | --- | --- |

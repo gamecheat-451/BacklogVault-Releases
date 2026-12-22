@@ -6,12 +6,12 @@
 
 ## Скачать
 
-**Версия v1.3.0-beta.2** · [Что изменилось](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.3.0-beta.2) · [Все версии](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+**Версия v1.3.0-beta.3** · [Что изменилось](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.3.0-beta.3) · [Все версии](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 | Платформа | Скачать | Установка |
 | --- | --- | --- |
-| Windows x64 | [ZIP · 126,7 МБ](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.3.0-beta.2/BacklogVault-Windows-v1.3.0-beta.2.zip) | Распакуйте архив целиком и запустите `BacklogVault.exe`. |
-| Android | [APK · 8,46 МБ](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.3.0-beta.2/BacklogVault-Android-v1.3.0-beta.2.apk) | Откройте APK на устройстве и подтвердите установку. |
+| Windows x64 | [ZIP · 126,71 МБ](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.3.0-beta.3/BacklogVault-Windows-v1.3.0-beta.3.zip) | Распакуйте архив целиком и запустите `BacklogVault.exe`. |
+| Android | [APK · 8,47 МБ](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.3.0-beta.3/BacklogVault-Android-v1.3.0-beta.3.apk) | Откройте APK на устройстве и подтвердите установку. |
 
 ## Что можно делать
 
@@ -23,7 +23,11 @@
 
 ## Как обновиться и сохранить библиотеку
 
-В этой бета-версии обновления устанавливаются вручную. Сначала выберите **«Резервная копия»** и сохраните JSON. Если пользуетесь синхронизацией, обновите оба устройства.
+**С beta.2 на beta.3 нужно перейти вручную.** Начиная с beta.3 приложение проверяет GitHub при запуске и затем раз в шесть часов, пока открыто. Аккаунт GitHub не требуется. Чтобы проверить версию самостоятельно, на Windows откройте **«Обновления»**, на Android — **«Ещё» → «Обновления»**.
+
+Если доступна новая версия, прочитайте описание изменений и нажмите **«Скачать»**. После проверки файла подтвердите установку. Windows перезапустит приложение. Если в выпуске изменилась версия Electron, распакуйте полный ZIP вручную. На Android подтвердите обновление в системном окне. Если Android запросит разрешение на установку из Backlog Vault, после выдачи разрешения вернитесь в приложение и снова нажмите **«Установить APK»**.
+
+**При ручной установке** следуйте инструкции ниже. Сначала выберите **«Резервная копия»** и сохраните JSON. Если пользуетесь синхронизацией, обновите оба устройства.
 
 - **Windows** — закройте приложение и распакуйте новую версию в отдельную папку. Сохраните папку `%APPDATA%\Backlog Vault` с данными.
 - **Android** — установите новый APK поверх текущей версии без удаления приложения и очистки данных.

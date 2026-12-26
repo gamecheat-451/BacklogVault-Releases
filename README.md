@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/nebula.png" width="92" alt="Логотип BacklogVault">
+<img src="assets/backlogvault-v.png" width="92" alt="Логотип BacklogVault">
 
 # BacklogVault
 
@@ -8,25 +8,24 @@
 
 Личная библиотека видеоигр для Windows и Android.
 
-[**v1.5.0-beta.3**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.3) · Публичная бета · 26 декабря 2026
+[**v1.5.0-beta.4**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.4) · Публичная бета · 26 декабря 2026
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Темы](#три-темы--одна-библиотека) · [История версий](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
-<img src="assets/banner.jpg" width="100%" alt="NEBULA — сумеречный пейзаж с аркой-хранилищем BacklogVault">
 
 </div>
 
 ## Скачать
 
-**Актуальная версия — 1.5.0-beta.3.** Windows и Android выходят одновременно.
+**Актуальная версия — 1.5.0-beta.4.** Windows и Android выходят одновременно.
 
 | Платформа | Скачать | Размер |
 | :--- | :--- | ---: |
-| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Setup-v1.5.0-beta.3.exe) | 71,3 МБ |
-| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Windows-v1.5.0-beta.3.zip) | 72,7 МБ |
-| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Android-v1.5.0-beta.3.apk) | 4,0 МБ |
+| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Setup-v1.5.0-beta.4.exe) | 71,1 МБ |
+| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Windows-v1.5.0-beta.4.zip) | 72,9 МБ |
+| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Android-v1.5.0-beta.4.apk) | 4,05 МБ |
 
-[Что нового в версии 1.5.0-beta.3](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.3) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/SHA256SUMS-v1.5.0-beta.3.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+[Что нового в версии 1.5.0-beta.4](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.4) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/SHA256SUMS-v1.5.0-beta.4.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 ## Возможности
 
@@ -48,43 +47,20 @@
 
 ## Три темы — одна библиотека
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/nebula.png" alt="NEBULA" width="76"><br>
-      <b>NEBULA</b><br>
-      Фиолетово-бирюзовая<br>Тема по умолчанию
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/signal.png" alt="SIGNAL" width="76"><br>
-      <b>SIGNAL</b><br>
-      Графит и лайм<br>Компактный интерфейс
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/cinema.png" alt="CINEMA" width="76"><br>
-      <b>CINEMA</b><br>
-      Тёплая янтарная палитра<br>Кинематографичный стиль
-    </td>
-  </tr>
-</table>
+| Aurora (по умолчанию) | Gallery | Focus |
+| :--- | :--- | :--- |
+| Мягкий фиолетовый градиент, плавные переходы и выделенная игра. | Обложки в центре внимания, лаконичная сетка. | Компактная библиотека и контекстная панель на широком экране. |
 
-Меняйте оформление в настройках — выбранная тема сохраняется на каждом устройстве.
+Меняйте оформление в настройках. Все три темы используют единый оранжевый логотип BacklogVault; выбор сохраняется на каждом устройстве.
 
-### Два режима Windows
+## Что нового в 1.5.0-beta.4
 
-| Галерея | Кино |
-| :--- | :--- |
-| Компактная шапка, большие обложки и максимум коллекции на экране. | Выделенная игра в кинематографичной шапке и более просторная сетка. |
-
-Режимы переключаются независимо от цветовой темы. Размер карточек регулируется в настройках оформления. По умолчанию используется Галерея.
-
-## Что нового в 1.5.0-beta.3
-
-- **Во что поиграть?** — настоящее анимированное колесо на Windows и Android с названиями игр, указателем, обложкой результата и пропуском без повторов.
-- **Жанры** — общие русские и английские названия, распознавание известных серий и жанровых фраз. В рулетке можно уточнить метаданные Steam без повторного импорта. Если категория неизвестна, её можно заполнить вручную.
-- **Оформление** — обновлены три темы: более выразительные градиенты, контрастные палитры и полупрозрачная мобильная навигация. Доработаны режимы Галерея и Кино на Windows.
-- **Скриншоты** — миниатюры с сохранением пропорций и отдельным просмотром с навигацией.
-- **Проверки** — 132 автоматических теста и мобильный предпросмотр на четырёх размерах экрана в трёх темах. Нативный интерфейс Windows и физические устройства требуют дополнительной проверки.
+- **Aurora, Gallery и Focus** — три новые темы с собственной компоновкой. Aurora выбрана по умолчанию; старые темы переводятся в Aurora.
+- **Aurora** — единый фон под шапкой и основной областью, без резких цветовых стыков.
+- **Windows** — собственные кнопки окна и бесшовные диалоги.
+- **Рулетка** — обновлённые сектора, читаемые подписи, плавное вращение; фильтры и пропуск игр сохранены.
+- **Логотип** — единый оранжевый знак приложения, в трее и установщике.
+- **Проверки** — 137 автоматических тестов и мобильный предпросмотр на четырёх размерах экрана в трёх темах. Нативный интерфейс Windows и физические устройства требуют дополнительной проверки.
 
 ## Установка и обновление
 
@@ -92,8 +68,8 @@
 <summary><b>Windows x64</b></summary>
 
 1. Перед обновлением полностью закройте BacklogVault, включая значок в трее.
-2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Setup-v1.5.0-beta.3.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
-3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Windows-v1.5.0-beta.3.zip) в отдельную папку и запустите `BacklogVault.exe`.
+2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Setup-v1.5.0-beta.4.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
+3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Windows-v1.5.0-beta.4.zip) в отдельную папку и запустите `BacklogVault.exe`.
 
 Приложение устанавливается в `%LOCALAPPDATA%\Programs\BacklogVault`, а локальные данные и настройки нативной версии находятся в `%LOCALAPPDATA%\BacklogVault.Native`. Не удаляйте папку данных при обновлении.
 
@@ -104,7 +80,7 @@
 <details open>
 <summary><b>Android</b></summary>
 
-1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Android-v1.5.0-beta.3.apk).
+1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.4/BacklogVault-Android-v1.5.0-beta.4.apk).
 2. Откройте скачанный файл на устройстве и установите приложение поверх предыдущей версии, не удаляя её.
 
 APK подписан тем же ключом, что и предыдущие беты. Минимальная версия системы — Android 8.0.

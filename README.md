@@ -8,24 +8,24 @@
 
 Личная библиотека видеоигр для Windows и Android.
 
-[**v1.5.0-beta.5**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.5) · Публичная бета · 26 декабря 2026
+[**v1.5.0-beta.7**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.7) · Публичная бета · Русский / English
 
-[Скачать](#скачать) · [Возможности](#возможности) · [Темы](#три-темы--одна-библиотека) · [История версий](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+[Скачать](#скачать) · [Возможности](#возможности) · [Темы](#темы-оформления) · [История версий](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 
 </div>
 
 ## Скачать
 
-**Актуальная версия — 1.5.0-beta.5.** Windows и Android выходят одновременно.
+**Актуальная версия — 1.5.0-beta.7.** Windows и Android выходят одновременно.
 
 | Платформа | Скачать | Размер |
 | :--- | :--- | ---: |
-| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Setup-v1.5.0-beta.5.exe) | 71,6 МБ |
-| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Windows-v1.5.0-beta.5.zip) | 73,5 МБ |
-| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Android-v1.5.0-beta.5.apk) | 4,03 МБ |
+| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Setup-v1.5.0-beta.7.exe) | 71,6 МБ |
+| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Windows-v1.5.0-beta.7.zip) | 74,7 МБ |
+| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Android-v1.5.0-beta.7.apk) | 4,04 МБ |
 
-[Что нового в версии 1.5.0-beta.5](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.5) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/SHA256SUMS-v1.5.0-beta.5.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+[Что нового в версии 1.5.0-beta.7](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.7) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/SHA256SUMS-v1.5.0-beta.7.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 ## Возможности
 
@@ -41,35 +41,35 @@
 
 ### Твой игровой путь
 
-| Играю | Беклог | Прошёл | Отложено | Брошено |
+| Играю | Беклог | Прошёл / Прошла | Отложено | Брошено |
 | :---: | :---: | :---: | :---: | :---: |
 | Сейчас | В планах | Завершено | На потом | Не продолжу |
 
-## Три темы — одна библиотека
+## Темы оформления
 
 | Aurora (по умолчанию) | Gallery | Focus |
 | :--- | :--- | :--- |
 | Мягкий фиолетовый градиент, плавные переходы и выделенная игра. | Обложки в центре внимания, лаконичная сетка. | Компактная библиотека и контекстная панель на широком экране. |
 
-Меняйте оформление в настройках. Все три темы используют единый оранжевый логотип BacklogVault; выбор сохраняется на каждом устройстве.
+Тема сохраняется отдельно на каждом устройстве.
 
-## Что нового в 1.5.0-beta.5
+## Что нового в 1.5.0-beta.7
 
-- **Windows WebView2** — основной интерфейс использует HTML/CSS утверждённых концептов Aurora, Gallery и Focus. Нативное ядро сохраняется.
-- **Aurora** — прозрачные слои, плавные переходы и шапка без отдельной системной полосы.
-- **Рулетка, карточки и скриншоты** — единое оформление, фильтры жанров и просмотр изображения без обрезки.
-- **Android** — доработанные прозрачные слои, адаптивная оранжевая иконка без белой подложки.
-- **Windows** — исправление ярлыка на рабочем столе, новый ICO.
-- **Проверки** — 137 автоматических тестов плюс визуальные проверки трёх тем в Chromium, с тестовым мостом для Windows. Расширенные диалоги Windows пока используют WPF. Реальные устройства и OTA требуют проверки.
+- **Русский и английский интерфейс.** При первом запуске выберите язык и пол. Если вы обновили приложение, откройте «Настройки → Язык и пол» (Settings → Language and gender). Выбор хранится на этом устройстве.
+- **Статусы.** В русском интерфейсе завершённые игры отмечаются как «Прошёл» или «Прошла», в английском — «Completed». Смена языка и пола сохраняет прогресс.
+- **Windows.** Кнопки управления окном остаются видны при прокрутке. «−» сворачивает окно на панель задач. «×» скрывает его в трее, если эта настройка включена, иначе закрывает приложение.
+- **Android.** Обновлены отступы для строки состояния и системной навигации.
+- **Карточки игр.** Кнопки больше не перекрывают нижний ряд скриншотов. При возврате из полноэкранного просмотра сохраняется место прокрутки.
+- **Большие коллекции.** Ускорены поиск и массовый выбор игр. В рулетке уточнён подсчёт игр по жанрам.
 
 ## Установка и обновление
 
 <details open>
 <summary><b>Windows x64</b></summary>
 
-1. Перед обновлением полностью закройте BacklogVault, включая значок в трее.
-2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Setup-v1.5.0-beta.5.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. Для нового интерфейса необходим Microsoft Edge WebView2 Runtime. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
-3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Windows-v1.5.0-beta.5.zip) в отдельную папку и запустите `BacklogVault.exe`.
+1. Перед обновлением полностью закройте BacklogVault. Если приложение остаётся в трее, нажмите правой кнопкой на его значок и выберите «Выход».
+2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Setup-v1.5.0-beta.7.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. Для нового интерфейса необходим Microsoft Edge WebView2 Runtime. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
+3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Windows-v1.5.0-beta.7.zip) в отдельную папку и запустите `BacklogVault.exe`.
 
 Приложение устанавливается в `%LOCALAPPDATA%\Programs\BacklogVault`, а локальные данные и настройки нативной версии находятся в `%LOCALAPPDATA%\BacklogVault.Native`. Не удаляйте папку данных при обновлении.
 
@@ -80,7 +80,7 @@
 <details open>
 <summary><b>Android</b></summary>
 
-1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.5/BacklogVault-Android-v1.5.0-beta.5.apk).
+1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.7/BacklogVault-Android-v1.5.0-beta.7.apk).
 2. Откройте скачанный файл на устройстве и установите приложение поверх предыдущей версии, не удаляя её.
 
 APK подписан тем же ключом, что и предыдущие беты. Минимальная версия системы — Android 8.0.
@@ -89,7 +89,7 @@ APK подписан тем же ключом, что и предыдущие б
 
 Перед обновлением рекомендуется сохранить резервную копию коллекции или выполнить синхронизацию Google Drive. При переходе со старых версий Windows используйте тот же Google-аккаунт для восстановления облачной библиотеки.
 
-> **Статус разработки:** публичная бета. Возможны ошибки; работа на реальных устройствах требует дополнительного тестирования. Это не финальный релиз 1.0.
+> **Публичная бета.** Пройдено 139 автоматических тестов. Интерфейс трёх тем проверен в Chromium. Установку, обновления и работу на реальных устройствах ещё предстоит проверить.
 
 ## Обратная связь
 

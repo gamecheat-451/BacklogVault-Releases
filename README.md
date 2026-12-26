@@ -8,7 +8,7 @@
 
 Личная библиотека видеоигр для Windows и Android.
 
-[**v1.5.0-beta.2**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.2) · Публичная бета · 26 декабря 2026
+[**v1.5.0-beta.3**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.3) · Публичная бета · 26 декабря 2026
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Темы](#три-темы--одна-библиотека) · [История версий](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
@@ -18,15 +18,15 @@
 
 ## Скачать
 
-**Актуальная версия — 1.5.0-beta.2.** Windows и Android выходят одновременно.
+**Актуальная версия — 1.5.0-beta.3.** Windows и Android выходят одновременно.
 
 | Платформа | Скачать | Размер |
 | :--- | :--- | ---: |
-| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Setup-v1.5.0-beta.2.exe) | 71,3 МБ |
-| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Windows-v1.5.0-beta.2.zip) | 72,5 МБ |
-| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Android-v1.5.0-beta.2.apk) | 4,0 МБ |
+| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Setup-v1.5.0-beta.3.exe) | 71,3 МБ |
+| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Windows-v1.5.0-beta.3.zip) | 72,7 МБ |
+| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Android-v1.5.0-beta.3.apk) | 4,0 МБ |
 
-[Что нового в версии 1.5.0-beta.2](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.2) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/SHA256SUMS-v1.5.0-beta.2.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+[Что нового в версии 1.5.0-beta.3](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.3) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/SHA256SUMS-v1.5.0-beta.3.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 ## Возможности
 
@@ -36,7 +36,7 @@
 | :--- | :--- |
 | **Игровая коллекция**<br>Игры с разных платформ, карточки, списки, поиск, сортировка, фильтры и массовое изменение статуса. | **История прохождения**<br>Оценки, заметки и статусы — возвращайтесь к отложенным играм и храните историю завершённых. |
 | **Steam и сторонние игры**<br>Импорт библиотеки Steam, доступное игровое время и достижения. В Windows — привязка EXE и учёт времени сторонних игр. | **Синхронизация**<br>Одна библиотека на компьютере и телефоне через Google Drive. Можно пользоваться приложением без аккаунта и хранить данные локально. |
-| **Во что поиграть?**<br>Подбор случайной игры из коллекции с учётом статусов и фильтров. | **Обложки и сведения**<br>Поиск доступных метаданных и обложек в каталогах, добавление и редактирование игр вручную. |
+| **Во что поиграть?**<br>Анимированная рулетка из коллекции с фильтрами статусов и жанров, уточнением жанров Steam и пропуском без повторов. | **Обложки и сведения**<br>Поиск доступных метаданных и обложек в каталогах, добавление и редактирование игр вручную. |
 
 > Для импорта данных Steam может потребоваться личный ключ Steam Web API. Доступность статистики зависит от настроек приватности профиля и работы внешних сервисов.
 
@@ -78,14 +78,13 @@
 
 Режимы переключаются независимо от цветовой темы. Размер карточек регулируется в настройках оформления. По умолчанию используется Галерея.
 
-## Что нового в 1.5.0-beta.2
+## Что нового в 1.5.0-beta.3
 
-- Два режима нативного Windows-интерфейса: **Галерея** и **Кино**.
-- Более крупные обложки, адаптивная сетка, настройка размера карточек, компактная статистика и боковая панель игры.
-- Обновлённая навигация, поиск и оформление элементов Windows.
-- Установщик предлагает создать ярлык на рабочем столе.
-- Android сохраняет прежний интерфейс; номер версии обновлён синхронно с Windows.
-- 125 автоматических тестов пройдены; необходима проверка интерфейса на реальных устройствах.
+- **Во что поиграть?** — настоящее анимированное колесо на Windows и Android с названиями игр, указателем, обложкой результата и пропуском без повторов.
+- **Жанры** — общие русские и английские названия, распознавание известных серий и жанровых фраз. В рулетке можно уточнить метаданные Steam без повторного импорта. Если категория неизвестна, её можно заполнить вручную.
+- **Оформление** — обновлены три темы: более выразительные градиенты, контрастные палитры и полупрозрачная мобильная навигация. Доработаны режимы Галерея и Кино на Windows.
+- **Скриншоты** — миниатюры с сохранением пропорций и отдельным просмотром с навигацией.
+- **Проверки** — 132 автоматических теста и мобильный предпросмотр на четырёх размерах экрана в трёх темах. Нативный интерфейс Windows и физические устройства требуют дополнительной проверки.
 
 ## Установка и обновление
 
@@ -93,8 +92,8 @@
 <summary><b>Windows x64</b></summary>
 
 1. Перед обновлением полностью закройте BacklogVault, включая значок в трее.
-2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Setup-v1.5.0-beta.2.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
-3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Windows-v1.5.0-beta.2.zip) в отдельную папку и запустите `BacklogVault.exe`.
+2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Setup-v1.5.0-beta.3.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
+3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Windows-v1.5.0-beta.3.zip) в отдельную папку и запустите `BacklogVault.exe`.
 
 Приложение устанавливается в `%LOCALAPPDATA%\Programs\BacklogVault`, а локальные данные и настройки нативной версии находятся в `%LOCALAPPDATA%\BacklogVault.Native`. Не удаляйте папку данных при обновлении.
 
@@ -105,7 +104,7 @@
 <details open>
 <summary><b>Android</b></summary>
 
-1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.2/BacklogVault-Android-v1.5.0-beta.2.apk).
+1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.3/BacklogVault-Android-v1.5.0-beta.3.apk).
 2. Откройте скачанный файл на устройстве и установите приложение поверх предыдущей версии, не удаляя её.
 
 APK подписан тем же ключом, что и предыдущие беты. Минимальная версия системы — Android 8.0.

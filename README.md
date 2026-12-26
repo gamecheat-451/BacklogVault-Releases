@@ -8,7 +8,7 @@
 
 Личная библиотека видеоигр для Windows и Android.
 
-[**v1.5.0-beta.8**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.8) · Публичная бета · Русский / English
+[**v1.5.0-beta.9**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.9) · Публичная бета · Русский / English
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Темы](#темы-оформления) · [История версий](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
@@ -17,15 +17,15 @@
 
 ## Скачать
 
-**Актуальная версия — 1.5.0-beta.8.** Windows и Android выходят одновременно.
+**Актуальная версия — 1.5.0-beta.9.** Windows и Android выходят одновременно.
 
 | Платформа | Скачать | Размер |
 | :--- | :--- | ---: |
-| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Setup-v1.5.0-beta.8.exe) | 71,6 МБ |
-| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Windows-v1.5.0-beta.8.zip) | 74,7 МБ |
-| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Android-v1.5.0-beta.8.apk) | 4,05 МБ |
+| **Windows x64** · рекомендуемый вариант | [**Установщик EXE**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Setup-v1.5.0-beta.9.exe) | 71,6 МБ |
+| Windows x64 · portable | [ZIP-архив](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Windows-v1.5.0-beta.9.zip) | 74,7 МБ |
+| **Android** · Android 8.0 и новее | [**APK**](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Android-v1.5.0-beta.9.apk) | 4,05 МБ |
 
-[Что нового в версии 1.5.0-beta.8](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.8) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/SHA256SUMS-v1.5.0-beta.8.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
+[Что нового в версии 1.5.0-beta.9](https://github.com/gamecheat-451/BacklogVault-Releases/releases/tag/v1.5.0-beta.9) · [Контрольные суммы SHA-256](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/SHA256SUMS-v1.5.0-beta.9.txt) · [Все релизы](https://github.com/gamecheat-451/BacklogVault-Releases/releases)
 
 ## Возможности
 
@@ -53,14 +53,11 @@
 
 Тема сохраняется отдельно на каждом устройстве.
 
-## Что нового в 1.5.0-beta.8
+## Что нового в 1.5.0-beta.9
 
-- **Android на весь экран.** Фон продолжается под часами и полоской жестов. Кнопки учитывают системные отступы.
-- **Windows.** Приложение может скачать и проверить установщик. Когда к играм не привязаны EXE, опрос процессов пропускается.
-- **Steam.** При уточнении жанров приложение заполняет пустые поля карточек. На Android загрузка года выпуска реже вызывает перерисовку списка.
-- **Яндекс Диск.** В настройках появился ручной перенос коллекции через WebDAV. Нужны доступ к WebDAV и пароль приложения. В корне Диска сохраняется открытый JSON до 16 МиБ. Импорт добавляет только отсутствующие игры. Для автоматической синхронизации используйте Google Drive.
-
-Язык и пол можно изменить в настройках на каждом устройстве. В русском интерфейсе статус завершённой игры меняется между «Прошёл» и «Прошла».
+- **Windows.** Редактор игры разделён на вкладки «Основное», «Медиа», «EXE · Steam» и «Каталог». Обложка показывается целиком. Кнопки «Сохранить» и «Отмена» закреплены снизу. Для сохранения можно нажать Ctrl+S.
+- **Жанры.** При сохранении карточки редактор объединяет распространённые дубли вроде «Action» и «Экшен».
+- **Android.** Обновлён номер версии. Интерфейс остался прежним.
 
 ## Установка и обновление
 
@@ -68,8 +65,8 @@
 <summary><b>Windows x64</b></summary>
 
 1. Перед обновлением полностью закройте BacklogVault. Если приложение остаётся в трее, нажмите правой кнопкой на его значок и выберите «Выход».
-2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Setup-v1.5.0-beta.8.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. Для нового интерфейса необходим Microsoft Edge WebView2 Runtime. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
-3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Windows-v1.5.0-beta.8.zip) в отдельную папку и запустите `BacklogVault.exe`.
+2. Скачайте [установщик EXE](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Setup-v1.5.0-beta.9.exe) и запустите его. Права администратора и отдельная установка .NET не требуются. Для нового интерфейса необходим Microsoft Edge WebView2 Runtime. На странице дополнительных действий можно включить или отключить создание ярлыка на рабочем столе (по умолчанию включено).
+3. Или распакуйте весь [portable ZIP](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Windows-v1.5.0-beta.9.zip) в отдельную папку и запустите `BacklogVault.exe`.
 
 Приложение устанавливается в `%LOCALAPPDATA%\Programs\BacklogVault`, а локальные данные и настройки нативной версии находятся в `%LOCALAPPDATA%\BacklogVault.Native`. Не удаляйте папку данных при обновлении.
 
@@ -80,7 +77,7 @@
 <details open>
 <summary><b>Android</b></summary>
 
-1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.8/BacklogVault-Android-v1.5.0-beta.8.apk).
+1. Скачайте [APK](https://github.com/gamecheat-451/BacklogVault-Releases/releases/download/v1.5.0-beta.9/BacklogVault-Android-v1.5.0-beta.9.apk).
 2. Откройте скачанный файл на устройстве и установите приложение поверх предыдущей версии, не удаляя её.
 
 APK подписан тем же ключом, что и предыдущие беты. Минимальная версия системы — Android 8.0.
@@ -89,7 +86,7 @@ APK подписан тем же ключом, что и предыдущие б
 
 Перед обновлением рекомендуется сохранить резервную копию коллекции или выполнить синхронизацию Google Drive. При переходе со старых версий Windows используйте тот же Google-аккаунт для восстановления облачной библиотеки.
 
-> **Публичная бета.** Пройдено 149 автоматических тестов. Интерфейс трёх тем проверен в Chromium. Установку, обновления и работу на реальных устройствах ещё предстоит проверить.
+> **Публичная бета.** Пройдено 150 автоматических тестов. Новый редактор ещё требует визуальной проверки на Windows. Установку, обновления и работу на реальных устройствах ещё предстоит проверить.
 
 ## Обратная связь
 
